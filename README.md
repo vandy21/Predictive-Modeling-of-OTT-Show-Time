@@ -7,6 +7,13 @@ The goal is to identify **key drivers of content success** and provide **actiona
 
 ---
 
+## 👨‍💻 Author
+**Vandana Kumari**
+
+This project is part of my practical data science work, focused on applying predictive modeling to real-world business problems.
+
+---
+
 ## 📁 Dataset Description
 The dataset contains **1000 rows and 8 features** including:
 
@@ -68,7 +75,7 @@ Key findings:
 - MAE: **0.028**
 - MAPE: **~7.5%**
 
-👉 The model explains ~75–77% variance, indicating a **strong predictive capability**.
+👉 The model explains ~75–77% variance, indicating a strong predictive capability.
 
 ---
 
@@ -116,4 +123,4 @@ Feel free to fork the repo and improve the model or add new features.
 ---
 
 ## 📬 Contact
-For queries or collaboration, connect via GitHub.
+For collaboration or business inquiries, connect via GitHub or reach out to RudraX HealthTech.
